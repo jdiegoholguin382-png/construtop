@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jdiegoholguin382-png.github.io/construtop/sitemap.xml

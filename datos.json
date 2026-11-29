@@ -1,0 +1,14 @@
+{
+  "modo": "lanzamiento",
+  "apps": {
+    "calcutop": "disponible",
+    "coltop": "disponible",
+    "constopgps": "disponible",
+    "cadtop": "disponible",
+    "convertop": "disponible",
+    "nivtop": "actualizacion",
+    "survtop": "actualizacion",
+    "ofitop": "no_disponible"
+  },
+  "galeria": []
+}
